@@ -613,7 +613,7 @@ function accuserReception_(numero, c) {
     '<div style="font-family:Arial,sans-serif;color:#3D2E25;max-width:600px;line-height:1.6;">' +
       '<p>Bonjour ' + echapper_(texte_(c.prenom)) + ',</p>' +
       '<p>Merci pour votre demande de soumission pour votre <strong>' + echapper_(texte_(c.typeMeuble).toLowerCase()) + '</strong>. ' +
-        'Je l\'ai bien reçue (référence ' + numero + ') et je vous réponds dans les 48 heures ouvrables.</p>' +
+        'Je l\'ai bien reçue (référence ' + numero + ') et je vous réponds dans les meilleurs délais.</p>' +
       '<p>Si vous avez d\'autres photos ou des précisions, répondez simplement à ce courriel.</p>' +
       '<p>Au plaisir,<br>' + echapper_(CONFIG.SIGNATURE) + '<br>' +
         '<span style="color:#9C8578;">' + CONFIG.TELEPHONE + '</span></p>' +
@@ -1562,7 +1562,7 @@ function traiterContact_(payload) {
       replyTo: props.getProperty('COURRIEL_ATELIER'),
       subject: 'Nous avons bien reçu votre message — ' + CONFIG.NOM_ATELIER,
       name: CONFIG.NOM_ATELIER,
-      body: 'Bonjour ' + texte_(c.prenom) + ',\n\nMerci pour votre message (référence ' + numero + '). Je vous réponds dans les 48 heures ouvrables.\n\n' +
+      body: 'Bonjour ' + texte_(c.prenom) + ',\n\nMerci pour votre message (référence ' + numero + '). Je vous réponds dans les meilleurs délais.\n\n' +
         'Au plaisir,\n' + CONFIG.SIGNATURE + '\n' + CONFIG.TELEPHONE,
     });
   } catch (err) { console.error('Accusé contact : ' + err); }
