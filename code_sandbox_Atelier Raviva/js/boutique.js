@@ -87,13 +87,13 @@
 
     compteur.textContent = enVente.length
       ? enVente.length + (enVente.length > 1 ? ' pièces disponibles' : ' pièce disponible') + (reserves.length ? ' · ' + reserves.length + ' réservée' + (reserves.length > 1 ? 's' : '') : '')
-      : 'Nouvelle collection en préparation';
+      : 'Aucune pièce en ce moment';
 
     vide.hidden = enVente.length > 0 || reserves.length > 0;
     if (!vide.hidden) {
       $('shopEmptyText').textContent = liste.length
-        ? 'Toutes nos pièces ont trouvé preneur ! Les prochaines sont en train de prendre vie à l\'atelier. Inscrivez-vous pour les découvrir avant tout le monde.'
-        : 'Les prochaines pièces sont en train de prendre vie à l\'atelier : décapage, retouches, teintes choisies avec soin. Inscrivez-vous pour les découvrir avant tout le monde.';
+        ? 'Toutes les pièces ont trouvé preneur ! Je chine et transforme des meubles au gré de mes coups de cœur, quand mon carnet de commandes me le permet. Inscrivez-vous pour être averti dès qu\'une pièce arrive.'
+        : 'Je chine et transforme des meubles au gré de mes coups de cœur, quand mon carnet de commandes me le permet. Inscrivez-vous pour être averti dès qu\'une pièce arrive.';
     }
 
     construireFiltres(liste);
@@ -208,10 +208,13 @@
 
     const dl = $('dlgCaracteristiques');
     dl.innerHTML = '';
-    [['Dimensions', m.dimensions], ['Matériau', m.materiau], ['Finition', m.finition], ['Catégorie', m.categorie]]
+    [['Dimensions (pouces)', m.dimensions], ['Matériau', m.materiau], ['Finition', m.finition], ['Catégorie', m.categorie]]
       .filter(([, v]) => v).forEach(([k, v]) => { dl.append(el('dt', { text: k }), el('dd', { text: v })); });
     $('dlgDescription').textContent = m.description || '';
     $('dlgDescription').hidden = !m.description;
+    [['dlgTransfo', m.transformations], ['dlgImperfections', m.imperfections]].forEach(([id, v]) => {
+      const bloc = $(id); bloc.hidden = !v; bloc.querySelector('p').textContent = v || '';
+    });
 
     const actions = $('dlgActions');
     actions.innerHTML = '';

@@ -872,8 +872,8 @@ function creerModeles_(ss) {
    BOUTIQUE — inventaire, réservations, abonnés
 ═══════════════════════════════════════════════ */
 const COLONNES_INVENTAIRE = [
-  'Code', 'Statut', 'Nom', 'Catégorie', 'Prix ($)', 'Dimensions', 'Matériau', 'Finition / style',
-  'Description', 'Dossier photos', 'Nb photos', 'Réservé par', 'Réservé le', 'Ajouté le',
+  'Code', 'Statut', 'Nom', 'Catégorie', 'Prix ($)', 'Dimensions (pouces)', 'Matériau', 'Finition / style',
+  'Description', 'Transformations réalisées', 'Imperfections', 'Dossier photos', 'Nb photos', 'Réservé par', 'Réservé le', 'Ajouté le',
 ];
 const STATUTS_INVENTAIRE = ['Brouillon', 'Disponible', 'Réservé', 'Vendu'];
 const CATEGORIES_MEUBLES = ['Commode', 'Buffet', 'Table', 'Chevet', 'Chaise / fauteuil', 'Bibliothèque', 'Armoire', 'Mobilier d\'appoint', 'Autre'];
@@ -886,7 +886,7 @@ const STATUTS_RESERVATION = ['Nouvelle réservation', 'Paiement reçu', 'Remis a
 
 const COLONNES_ABONNES = ['Inscrit le', 'Prénom', 'Courriel', 'Intérêt', 'Source'];
 
-const CLE_CACHE_INVENTAIRE = 'inventaire_public_v1';
+const CLE_CACHE_INVENTAIRE = 'inventaire_public_v2';
 const REGEX_COURRIEL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 
@@ -907,6 +907,8 @@ function installerBoutique_(ss, props) {
   corpsInv('Réservé le').setNumberFormat('yyyy-mm-dd');
   inv.setColumnWidth(ci['Nom'] + 1, 220);
   inv.setColumnWidth(ci['Description'] + 1, 320);
+  inv.setColumnWidth(ci['Transformations réalisées'] + 1, 280);
+  inv.setColumnWidth(ci['Imperfections'] + 1, 240);
   inv.setColumnWidth(ci['Dossier photos'] + 1, 160);
   const plageInv = inv.getRange(2, 1, lignes, inv.getLastColumn());
   const S = '$' + columnToLetter_(ci['Statut'] + 1) + '2';
@@ -1069,10 +1071,12 @@ function lireInventairePublic_() {
       categorie: texte_(d[col['Catégorie']]) || 'Autre',
       prix: Number(d[col['Prix ($)']]) || null,
       statut: statut,
-      dimensions: texte_(d[col['Dimensions']]),
+      dimensions: texte_(d[col['Dimensions (pouces)'] !== undefined ? col['Dimensions (pouces)'] : col['Dimensions']]),
       materiau: texte_(d[col['Matériau']]),
       finition: texte_(d[col['Finition / style']]),
       description: texte_(d[col['Description']]),
+      transformations: col['Transformations réalisées'] !== undefined ? texte_(d[col['Transformations réalisées']]) : '',
+      imperfections: col['Imperfections'] !== undefined ? texte_(d[col['Imperfections']]) : '',
       nouveau: statut === 'Disponible' && ajoute instanceof Date && ajoute >= limiteNouveau,
       photos: photos.apres,
       avant: photos.avant,

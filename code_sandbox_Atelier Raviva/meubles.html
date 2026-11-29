@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=logo-20261128" />
-  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/pages.css?v=20261129" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 </head>
@@ -62,8 +62,8 @@
         <!-- Aucune pièce disponible -->
         <div class="shop-empty" id="shopEmpty" hidden>
           <div class="shop-empty-mark" aria-hidden="true">✦</div>
-          <h2 class="shop-empty-title">Nouvelle collection <em>en préparation</em></h2>
-          <p class="shop-empty-text" id="shopEmptyText">Les prochaines pièces sont en train de prendre vie à l'atelier : décapage, retouches, teintes choisies avec soin. Inscrivez-vous pour les découvrir avant tout le monde.</p>
+          <h2 class="shop-empty-title">Aucune pièce <em>en ce moment</em></h2>
+          <p class="shop-empty-text" id="shopEmptyText">Je chine et transforme des meubles au gré de mes coups de cœur, quand mon carnet de commandes me le permet. Inscrivez-vous pour être averti dès qu'une pièce arrive.</p>
           <a href="#nouveautes" class="btn btn-primary">Être averti des nouveautés</a>
         </div>
 
@@ -86,7 +86,7 @@
           <li>Pièce unique, transformée à la main</li>
           <li>Réservée <span id="promiseDelay">48 h</span> pour vous, sans payer en ligne</li>
           <li>Virement Interac ou paiement à la cueillette</li>
-          <li>Cueillette ou livraison à convenir</li>
+          <li>Cueillette à l'atelier, ou livraison possible moyennant des frais</li>
         </ul>
       </div>
     </section>
@@ -174,6 +174,9 @@
         <p class="meuble-prix" id="dlgPrix"></p>
         <dl class="meuble-caracteristiques" id="dlgCaracteristiques"></dl>
         <p class="meuble-description" id="dlgDescription"></p>
+        <div class="meuble-bloc" id="dlgTransfo" hidden><h4>Transformations réalisées</h4><p></p></div>
+        <div class="meuble-bloc" id="dlgImperfections" hidden><h4>À savoir</h4><p></p></div>
+        <p class="meuble-conditions">Prix taxes en sus · Cueillette à l'atelier, ou livraison possible moyennant des frais</p>
 
         <div id="dlgActions"></div>
 
@@ -249,6 +252,6 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/boutique.js"></script>
+  <script src="js/boutique.js?v=20261129"></script>
 </body>
 </html>

@@ -159,7 +159,7 @@ La page **Meubles à vendre** du site se remplit toute seule à partir de l'ongl
 ### Ajouter un meuble (2 minutes)
 1. Dans l'onglet **Inventaire**, écrivez le **nom** du meuble sur une nouvelle ligne, par exemple « Commode Sauge ».
 2. En quelques secondes, le **Code** (M-001…), le statut **Brouillon** et un lien **Dossier photos** apparaissent.
-3. Remplissez **Catégorie**, **Prix ($)**, **Dimensions**, **Matériau**, **Finition / style** et une petite **Description**.
+3. Remplissez **Catégorie**, **Prix ($)**, **Dimensions (pouces)**, **Matériau**, **Finition / style**, une petite **Description**, puis **Transformations réalisées** (ce que vous avez fait au meuble) et **Imperfections** (les petites marques qui restent, pour que l'acheteur le sache). Les prix s'affichent « taxes en sus » sur le site.
 4. Cliquez sur le lien **Dossier photos** et déposez-y les photos, depuis l'ordinateur ou depuis l'appli Google Drive du cellulaire :
    - les photos s'affichent dans l'ordre de leur nom de fichier, et la première sert de photo principale ;
    - nommez **avant** la photo du meuble *avant* sa transformation : elle apparaît quand on survole la carte, et dans la fiche avec l'étiquette « Avant ».

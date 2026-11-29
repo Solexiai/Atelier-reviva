@@ -1628,3 +1628,9 @@ button[type="submit"]:disabled {
   .stat-row>div+div{border-left:0;border-top:1px solid var(--sand-light);padding-top:1.8rem}
   .stat-row .stat-n{font-size:2.8rem}
 }
+
+.srv-note{margin-top:.9rem;padding:.8rem 1rem;background:var(--cream);border-left:3px solid var(--terracotta);font-size:.82rem;line-height:1.55;color:var(--brown-text)}
+.meuble-bloc{margin:1rem 0;padding:.9rem 1.1rem;background:var(--cream);border-radius:var(--radius-sm)}
+.meuble-bloc h4{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta);margin-bottom:.35rem;font-weight:500}
+.meuble-bloc p{font-size:.88rem;line-height:1.6;color:var(--brown-text)}
+.meuble-conditions{font-size:.76rem;color:var(--text-muted);margin:.8rem 0 1rem;line-height:1.5}
