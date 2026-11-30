@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://atelierreviva.ca/contact.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=logo-20261128" /><link rel="stylesheet" href="css/pages.css?v=20261130" />
+  <link rel="stylesheet" href="css/style.css?v=logo-20261128" /><link rel="stylesheet" href="css/pages.css?v=20261130c" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 </head>
@@ -27,9 +27,10 @@
       <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span>/</span><span>Contact</span></nav>
       <span class="page-hero-eyebrow">On vous écoute</span>
       <h1>Parlons de votre <em>projet</em></h1>
-      <p>Une question, un meuble à transformer, une pièce vue dans la boutique ? Écrivez-nous ou appelez : nous répondons dans les meilleurs délais.</p>
+      <p>Une question, un meuble à transformer, une pièce vue dans la boutique ? Appelez ou écrivez-nous par courriel : nous répondons dans les meilleurs délais.</p>
       <div class="contact-actions">
         <a href="tel:+15144306221" class="btn btn-primary btn-wrap">Appeler le (514) 430-6221</a>
+        <a href="mailto:atelier.reviva.meubles@gmail.com" class="btn btn-outline btn-wrap">Écrire un courriel</a>
         <a href="services.html#soumission" class="btn btn-outline btn-wrap">Demander une soumission</a>
       </div>
     </section>
@@ -38,43 +39,15 @@
       <div class="container">
         <div class="contact-grid">
 
-          <!-- Formulaire de contact (envoyé au Google Sheets de l'atelier, onglet Messages) -->
+          <!-- Carte de l'atelier -->
           <div>
-            <div class="contact-form-card">
-              <div class="form-success" id="contactSuccess" tabindex="-1">
-                <div class="form-success-icon">✦</div>
-                <h3>Message envoyé !</h3>
-                <p>Merci, nous avons bien reçu votre message<span id="contactNumero"></span>. Un accusé de réception vient de partir dans votre boîte courriel ; nous vous répondons dans les meilleurs délais.</p>
+            <div class="contact-map-card">
+              <iframe class="contact-map" title="Carte : Atelier Reviva, 1853 rue Théodore, Montréal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+                src="https://www.google.com/maps?q=Atelier+Reviva,+1853+Rue+Th%C3%A9odore,+Montr%C3%A9al,+QC+H1V+3B7&amp;t=k&amp;z=17&amp;hl=fr&amp;output=embed"></iframe>
+              <div class="contact-map-pied">
+                <div><strong>Atelier Reviva</strong><span>1853, rue Théodore, Montréal (QC) H1V 3B7</span></div>
+                <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Atelier+Reviva,+1853+Rue+Th%C3%A9odore,+Montr%C3%A9al,+QC+H1V+3B7" target="_blank" rel="noopener">Itinéraire</a>
               </div>
-
-              <form id="contactForm" novalidate>
-                <h2 class="contact-form-title">Écrivez-nous</h2>
-                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field" />
-                <div class="form-grid-2">
-                  <div class="form-group"><label class="form-label" for="cPrenom">Prénom <span class="required">*</span></label><input type="text" id="cPrenom" name="prenom" class="form-input" autocomplete="given-name" required /></div>
-                  <div class="form-group"><label class="form-label" for="cNom">Nom</label><input type="text" id="cNom" name="nom" class="form-input" autocomplete="family-name" /></div>
-                </div>
-                <div class="form-grid-2">
-                  <div class="form-group"><label class="form-label" for="cEmail">Courriel <span class="required">*</span></label><input type="email" id="cEmail" name="email" class="form-input" autocomplete="email" required /></div>
-                  <div class="form-group"><label class="form-label" for="cTel">Téléphone</label><input type="tel" id="cTel" name="telephone" class="form-input" autocomplete="tel" placeholder="514 000-0000" /></div>
-                </div>
-                <div class="form-grid-2">
-                  <div class="form-group"><label class="form-label" for="cSujet">Sujet <span class="required">*</span></label>
-                    <select id="cSujet" name="sujet" class="form-select" required>
-                      <option value="" disabled selected>Choisissez</option>
-                      <option>Question générale</option>
-                      <option>Meuble à transformer</option>
-                      <option>Meuble de la boutique</option>
-                      <option>Collaboration / autre</option>
-                    </select></div>
-                  <div class="form-group"><label class="form-label" for="cVille">Ville</label><input type="text" id="cVille" name="ville" class="form-input" placeholder="Ex. : Longueuil" /></div>
-                </div>
-                <p class="contact-hint" id="contactHint" hidden>Pour un meuble à transformer, le <a href="services.html#soumission">formulaire de soumission</a> permet d'envoyer des photos et d'obtenir un prix plus vite.</p>
-                <div class="form-group"><label class="form-label" for="cMessage">Message <span class="required">*</span></label><textarea id="cMessage" name="message" class="form-textarea" rows="5" required></textarea></div>
-                <label class="form-check"><input type="checkbox" name="consentement" required /><span class="form-check-label">J'accepte d'être contacté(e) par Atelier Reviva au sujet de mon message (voir la <a href="confidentialite.html" target="_blank">politique de confidentialité</a>). <span class="required">*</span></span></label>
-                <p class="form-alert" id="contactErreur" role="alert" hidden></p>
-                <button type="submit" class="btn btn-primary btn-wrap contact-submit" id="contactSubmit">Envoyer mon message</button>
-              </form>
             </div>
           </div>
 
@@ -85,7 +58,7 @@
               <ul class="contact-coord">
                 <li><span class="contact-coord-label">Téléphone</span><a href="tel:+15144306221">(514) 430-6221</a></li>
                 <li><span class="contact-coord-label">Courriel</span><a href="mailto:atelier.reviva.meubles@gmail.com">atelier.reviva.meubles@gmail.com</a></li>
-                <li><span class="contact-coord-label">Atelier</span><span>Montréal, Québec — adresse fournie lors de la prise de rendez-vous</span></li>
+                <li><span class="contact-coord-label">Atelier</span><span>1853, rue Théodore, Montréal (QC) H1V 3B7</span></li>
               </ul>
 
               <div class="contact-heures">
