@@ -75,7 +75,7 @@ Chaque ligne est une demande. La seule chose à faire est de **changer le Statut
 
 | Statut choisi | Ce qui se met à jour |
 |---|---|
-| Nouvelle demande | Rappel dans 2 jours pour envoyer la soumission (promesse de 48 h) |
+| Nouvelle demande | Rappel dans 2 jours pour envoyer la soumission (rappel interne, rien n'est promis au client) |
 | Soumission envoyée | Date d'envoi notée, relance prévue **dans 3 jours** |
 | Relancé | Compteur de relances +1, prochaine relance **dans 5 jours** |
 | Acceptée | Plus de relance |
