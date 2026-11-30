@@ -1648,3 +1648,12 @@ button[type="submit"]:disabled {
 .contact-map-pied strong{display:block;font-family:var(--font-serif);font-weight:500;font-size:1.2rem;color:var(--text-main)}
 .contact-map-pied span{font-size:.88rem;color:var(--brown-text)}
 @media(max-width:768px){.contact-map{height:360px}}
+
+/* Contact : zones desservies */
+.zones-section{background:var(--cream);border-top:1px solid var(--sand-light)}
+.zones-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-md)}
+.zone-card{background:var(--white);border:1px solid var(--sand-light);border-radius:var(--radius-md);padding:2rem 1.8rem;border-top:3px solid var(--terracotta)}
+.zone-card h3{font-family:var(--font-serif);font-weight:500;font-size:1.5rem;color:var(--text-main);margin-bottom:.8rem}
+.zone-card p{font-size:.95rem;line-height:1.75;color:var(--brown-text)}
+.contact-zones a{color:var(--terracotta);white-space:nowrap}
+@media(max-width:900px){.zones-grid{grid-template-columns:1fr}}
