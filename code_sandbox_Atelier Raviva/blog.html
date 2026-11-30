@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://atelierreviva.com/blog.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=20261130" /><link rel="stylesheet" href="css/pages.css?v=20261130" />
+  <link rel="stylesheet" href="css/style.css?v=20261130" /><link rel="stylesheet" href="css/pages.css?v=20261130e" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 </head>
@@ -35,10 +35,8 @@
       <div class="container">
         <div class="filter-bar">
           <button class="filter-btn active" data-filter="all">Tous</button>
-          <button class="filter-btn" data-filter="conseils">Conseils entretien</button>
-          <button class="filter-btn" data-filter="peinture">Peinture &amp; finition</button>
-          <button class="filter-btn" data-filter="restauration">Restauration</button>
-          <button class="filter-btn" data-filter="vintage">Meuble vintage</button>
+          <button class="filter-btn" data-filter="conseils">Conseils</button>
+          <button class="filter-btn" data-filter="peinture">Techniques</button>
           <button class="filter-btn" data-filter="avantapres">Avant / Après</button>
           <button class="filter-btn" data-filter="deco">Décoration</button>
         </div>
@@ -46,76 +44,36 @@
     </section>
 
     <!-- ARTICLE VEDETTE -->
-    <section style="background:var(--ivory); padding:2rem var(--space-md) 0;">
-      <div class="container">
-        <article style="display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--white);border:1px solid var(--sand-light);border-radius:var(--radius-lg);overflow:hidden;margin-bottom:var(--space-lg);" data-category="restauration avantapres">
-          <div style="overflow:hidden;min-height:400px;"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80&auto=format&fit=crop" alt="Comment revaloriser un meuble ancien — Atelier Reviva" style="width:100%;height:100%;object-fit:cover;transition:transform 0.7s ease;" loading="eager" /></div>
-          <div style="padding:3.5rem;display:flex;flex-direction:column;justify-content:center;gap:1rem;">
-            <div style="display:flex;gap:0.7rem;flex-wrap:wrap;">
-              <span style="font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:white;background:var(--terracotta);padding:0.25rem 0.8rem;border-radius:100px;">Article vedette</span>
-              <span style="font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);background:rgba(184,154,106,0.1);padding:0.25rem 0.8rem;border-radius:100px;">Restauration</span>
-            </div>
-            <h2 style="font-family:var(--font-serif);font-size:2rem;font-weight:400;line-height:1.2;color:var(--text-main);">Comment revaloriser un meuble ancien étape par étape</h2>
-            <p style="font-size:0.9rem;color:var(--brown-text);line-height:1.75;">Vous avez hérité d'un meuble ancien ou déniché une pièce à transformer ? Voici le guide complet pour redonner vie à un meuble avec les bonnes étapes, les bons matériaux et les bons gestes.</p>
-            <div style="display:flex;align-items:center;justify-content:space-between;">
-              <span style="font-size:0.72rem;color:var(--text-muted);">Juliette Delannoy · 15 mars 2025</span>
-              <a href="#" class="btn btn-outline btn-sm">Lire l'article</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
+    
 
     <!-- GRILLE ARTICLES -->
     <section class="section-pad" style="background:var(--ivory);padding-top:0;">
       <div class="container">
         <div class="blog-grid" id="blogGrid">
-
-          <article class="blog-card" data-category="peinture">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=700&q=80&auto=format&fit=crop" alt="Quelle peinture choisir pour un meuble en bois" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Peinture &amp; finition</span><h2 class="blog-card-title">Quelle peinture choisir pour un meuble en bois</h2><p class="blog-card-excerpt">Peinture à la craie, minérale ou satinée ? Découvrez les différences et comment choisir selon votre meuble.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
-          </article>
-
-          <article class="blog-card" data-category="restauration vintage">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=700&q=80&auto=format&fit=crop" alt="Comment restaurer une commode vintage" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Restauration · Vintage</span><h2 class="blog-card-title">Comment restaurer une commode vintage</h2><p class="blog-card-excerpt">De l'évaluation initiale à la finition finale — le processus complet pour redonner vie à une commode ancienne.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
-          </article>
-
-          <article class="blog-card" data-category="conseils deco">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700&q=80&auto=format&fit=crop" alt="Pourquoi acheter un meuble revalorisé" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Décoration · Conseils</span><h2 class="blog-card-title">Pourquoi acheter un meuble revalorisé</h2><p class="blog-card-excerpt">Cinq bonnes raisons de choisir un meuble restauré plutôt qu'un meuble neuf en grande surface.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
-          </article>
-
           <article class="blog-card" data-category="conseils">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1549187774-b4e9b0445b41?w=700&q=80&auto=format&fit=crop" alt="Les avantages de la seconde main en décoration" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Conseils entretien</span><h2 class="blog-card-title">Les avantages de la seconde main en décoration</h2><p class="blog-card-excerpt">Caractère, durabilité, unicité et impact environnemental réduit — la seconde main s'impose dans la déco contemporaine.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+            <a class="blog-card-img" href="blog-pourquoi-choisir-un-meuble-revalorise.html"><img src="assets/images/blog/pourquoi-choisir-un-meuble-revalorise.jpg" alt="Pourquoi choisir un meuble revalorisé" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Conseils</span><h2 class="blog-card-title"><a href="blog-pourquoi-choisir-un-meuble-revalorise.html">Pourquoi choisir un meuble revalorisé</a></h2><p class="blog-card-excerpt">Du bois de qualité, une pièce unique et un geste pour l&#x27;environnement : trois bonnes raisons de ne pas acheter neuf.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-pourquoi-choisir-un-meuble-revalorise.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
           </article>
-
-          <article class="blog-card" data-category="peinture">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=700&q=80&auto=format&fit=crop" alt="Comment préparer un meuble avant peinture" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Peinture &amp; finition</span><h2 class="blog-card-title">Comment préparer un meuble avant peinture</h2><p class="blog-card-excerpt">Le ponçage, le dégraissage et l'apprêtage — des étapes essentielles pour un résultat professionnel et durable.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+          <article class="blog-card" data-category="avantapres">
+            <a class="blog-card-img" href="blog-idees-pour-transformer-un-buffet-ancien.html"><img src="assets/images/blog/idees-pour-transformer-un-buffet-ancien.jpg" alt="Idées pour transformer un buffet ancien" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Avant / Après</span><h2 class="blog-card-title"><a href="blog-idees-pour-transformer-un-buffet-ancien.html">Idées pour transformer un buffet ancien</a></h2><p class="blog-card-excerpt">Bois naturel, deux tons, cannage ou nouvelles poignées : quatre pistes pour moderniser un buffet sans lui faire perdre son âme.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-idees-pour-transformer-un-buffet-ancien.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
           </article>
-
-          <article class="blog-card" data-category="peinture conseils">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1618220252344-8ec99ec624b1?w=700&q=80&auto=format&fit=crop" alt="Comment protéger la finition d'un meuble peint" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Peinture &amp; finition</span><h2 class="blog-card-title">Comment protéger la finition d'un meuble peint</h2><p class="blog-card-excerpt">Cire, vernis mat ou satiné — comment choisir la bonne protection selon l'usage et le style de votre meuble.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
-          </article>
-
-          <article class="blog-card" data-category="vintage avantapres">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80&auto=format&fit=crop" alt="Idées pour transformer un buffet ancien" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Avant / Après · Vintage</span><h2 class="blog-card-title">Idées pour transformer un buffet ancien</h2><p class="blog-card-excerpt">Couleurs, quincailleries, cannage et tapisserie — toutes les options pour moderniser un buffet des années 50 ou 60.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
-          </article>
-
           <article class="blog-card" data-category="deco">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=700&q=80&auto=format&fit=crop" alt="Intégrer un meuble restauré dans un intérieur moderne" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Décoration</span><h2 class="blog-card-title">Intégrer un meuble restauré dans un intérieur moderne</h2><p class="blog-card-excerpt">Tendances 2025 : comment marier une pièce vintage avec une déco contemporaine pour un résultat harmonieux et unique.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+            <a class="blog-card-img" href="blog-integrer-un-meuble-ancien-dans-un-interieur-moderne.html"><img src="assets/images/blog/integrer-un-meuble-ancien-dans-un-interieur-moderne.jpg" alt="Intégrer un meuble ancien dans un intérieur moderne" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Décoration</span><h2 class="blog-card-title"><a href="blog-integrer-un-meuble-ancien-dans-un-interieur-moderne.html">Intégrer un meuble ancien dans un intérieur moderne</a></h2><p class="blog-card-excerpt">Un meuble qui a du vécu réchauffe un décor contemporain. Quelques repères pour réussir le mélange.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-integrer-un-meuble-ancien-dans-un-interieur-moderne.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
           </article>
-
-          <article class="blog-card" data-category="conseils restauration">
-            <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=700&q=80&auto=format&fit=crop" alt="5 erreurs à éviter lors de la restauration d'un meuble" loading="lazy"/></div>
-            <div class="blog-card-body"><span class="blog-card-cat">Conseils · Restauration</span><h2 class="blog-card-title">5 erreurs à éviter lors de la restauration d'un meuble</h2><p class="blog-card-excerpt">Les pièges les plus fréquents et comment les éviter pour un résultat professionnel, même en faisant soi-même.</p><div class="blog-card-footer"><span>Juliette D.</span><a href="#" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+          <article class="blog-card" data-category="peinture">
+            <a class="blog-card-img" href="blog-paint-wash-adoucir-un-bois-trop-jaune.html"><img src="assets/images/blog/paint-wash-adoucir-un-bois-trop-jaune.jpg" alt="Le paint wash : adoucir un bois trop jaune ou orangé" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Techniques</span><h2 class="blog-card-title"><a href="blog-paint-wash-adoucir-un-bois-trop-jaune.html">Le paint wash : adoucir un bois trop jaune ou orangé</a></h2><p class="blog-card-excerpt">Une technique toute simple pour garder le grain du bois visible, tout en atténuant les teintes qui ont mal vieilli.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-paint-wash-adoucir-un-bois-trop-jaune.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
           </article>
-
+          <article class="blog-card" data-category="conseils">
+            <a class="blog-card-img" href="blog-entretenir-un-meuble-revalorise.html"><img src="assets/images/blog/entretenir-un-meuble-revalorise.jpg" alt="Comment entretenir un meuble revalorisé" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Conseils entretien</span><h2 class="blog-card-title"><a href="blog-entretenir-un-meuble-revalorise.html">Comment entretenir un meuble revalorisé</a></h2><p class="blog-card-excerpt">Un meuble transformé est protégé par un vernis. Quelques gestes simples suffisent à le garder beau longtemps.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-entretenir-un-meuble-revalorise.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+          </article>
+          <article class="blog-card" data-category="conseils">
+            <a class="blog-card-img" href="blog-preparer-sa-demande-de-soumission.html"><img src="assets/images/blog/preparer-sa-demande-de-soumission.jpg" alt="Bien préparer votre demande de soumission" loading="lazy"/></a>
+            <div class="blog-card-body"><span class="blog-card-cat">Conseils pratiques</span><h2 class="blog-card-title"><a href="blog-preparer-sa-demande-de-soumission.html">Bien préparer votre demande de soumission</a></h2><p class="blog-card-excerpt">De bonnes photos, les dimensions en pouces et quelques inspirations : tout ce qu&#x27;il faut pour recevoir une soumission précise.</p><div class="blog-card-footer"><span>Atelier Reviva</span><a href="blog-preparer-sa-demande-de-soumission.html" class="link-arrow" style="font-size:0.72rem;">Lire <span>→</span></a></div></div>
+          </article>
         </div>
       </div>
     </section>
