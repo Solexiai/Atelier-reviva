@@ -29,6 +29,19 @@
 
   const tags = p => [p.meuble, p.service].filter(Boolean).join(' · ');
 
+  /* Fiche artisanale : travail effectué, techniques, teintes */
+  function fiche(dl, p) {
+    if (!dl) return;
+    const lignes = [['Travail effectué', p.travail], ['Techniques', p.techniques], ['Teintes et couleurs', p.teintes]].filter(([, v]) => v);
+    dl.innerHTML = '';
+    lignes.forEach(([k, v]) => {
+      const dt = document.createElement('dt'); dt.textContent = k;
+      const dd = document.createElement('dd'); dd.textContent = v;
+      dl.append(dt, dd);
+    });
+    dl.hidden = !lignes.length;
+  }
+
   /* ── Curseur avant / après ──
      Glisser au doigt ou à la souris (le défilement vertical reste possible sur cellulaire),
      ou flèches du clavier grâce au curseur caché. */
@@ -145,6 +158,7 @@
       $('realVedetteTags').textContent = tags(vedette);
       $('realVedetteDesc').textContent = vedette.description || '';
       $('realVedetteDesc').hidden = !vedette.description;
+      fiche($('realVedetteFiche'), vedette);
       $('realVedetteBtn').onclick = () => ouvrir(vedette);
     }
 
@@ -202,6 +216,7 @@
     $('rdTags').textContent = tags(p);
     $('rdDescription').textContent = p.description || '';
     $('rdDescription').hidden = !p.description;
+    fiche($('rdFiche'), p);
 
     history.replaceState(null, '', '#projet-' + p.code);
     if (typeof dialog.showModal === 'function') dialog.showModal(); else dialog.setAttribute('open', '');

@@ -203,7 +203,7 @@ La page **Portfolio** montre les transformations avec un curseur **avant / aprè
 
 ### Ajouter une réalisation
 1. Dans l'onglet **Réalisations**, écrivez le **nom** du projet, par exemple « Commode Haussmann Terracotta ». Le **Code** (P-001…), le statut **Brouillon** et un lien **Dossier photos** apparaissent tout seuls.
-2. Remplissez **Type de meuble**, **Service** et une courte **Description** : état de départ, travail fait, finition choisie.
+2. Remplissez **Type de meuble**, **Service** et une courte **Description**. Puis, pour mettre en valeur le travail artisanal : **Travail effectué** (ex. : sablage complet, poignées remplacées), **Techniques** (ex. : paint wash, peinture à la main, vernis protecteur) et **Teintes et couleurs** (ex. : vert sauge, chêne naturel). Ces trois cases s'affichent sous la photo ; laissez-les vides si vous n'avez rien à dire.
 3. Dans le dossier photos, déposez :
    - la photo **avant**, nommée « avant » ;
    - une ou plusieurs photos **après**. La première, par ordre de nom de fichier, est comparée à la photo avant dans le curseur. Les autres apparaissent en vignettes dans la fiche du projet.

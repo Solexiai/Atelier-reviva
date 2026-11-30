@@ -1381,10 +1381,10 @@ function traiterAbonnement_(payload) {
 /* ═══════════════════════════════════════════════
    RÉALISATIONS — page « Portfolio » du site
 ═══════════════════════════════════════════════ */
-const COLONNES_REALISATIONS = ['Code', 'Statut', 'Nom', 'Type de meuble', 'Service', 'Description', 'Vedette', 'Dossier photos', 'Nb photos', 'Ajouté le'];
+const COLONNES_REALISATIONS = ['Code', 'Statut', 'Nom', 'Type de meuble', 'Service', 'Description', 'Travail effectué', 'Techniques', 'Teintes et couleurs', 'Vedette', 'Dossier photos', 'Nb photos', 'Ajouté le'];
 const STATUTS_REALISATION = ['Brouillon', 'Publié'];
-const SERVICES_REALISATION = ['Revalorisation complète', 'Peinture et finition', 'Restauration esthétique', 'Conseils personnalisés'];
-const CLE_CACHE_REALISATIONS = 'realisations_public_v1';
+const SERVICES_REALISATION = ['Revalorisation et transformation', 'Bois naturel et teintes', 'Peinture et finitions', 'Conseils personnalisés'];
+const CLE_CACHE_REALISATIONS = 'realisations_public_v2';
 
 function installerRealisations_(ss, props) {
   const sheet = preparerOnglet_(ss, CONFIG.ONGLET_REALISATIONS, COLONNES_REALISATIONS);
@@ -1400,6 +1400,7 @@ function installerRealisations_(ss, props) {
   corps('Ajouté le').setNumberFormat('yyyy-mm-dd');
   sheet.setColumnWidth(c['Nom'] + 1, 220);
   sheet.setColumnWidth(c['Description'] + 1, 340);
+  ['Travail effectué', 'Techniques', 'Teintes et couleurs'].forEach(n => sheet.setColumnWidth(c[n] + 1, 240));
   sheet.setColumnWidth(c['Dossier photos'] + 1, 160);
   sheet.getRange(1, c['Nom'] + 1).setNote('Pour ajouter une réalisation : écrivez son nom ici. Le code et le dossier photos apparaissent tout seuls. ' +
     'Déposez la photo d\'avant (nommez-la « avant ») et les photos d\'après, puis passez le Statut à Publié.');
@@ -1475,6 +1476,9 @@ function lireRealisationsPublic_() {
         meuble: texte_(d[c['Type de meuble']]),
         service: texte_(d[c['Service']]),
         description: texte_(d[c['Description']]),
+        travail: c['Travail effectué'] !== undefined ? texte_(d[c['Travail effectué']]) : '',
+        techniques: c['Techniques'] !== undefined ? texte_(d[c['Techniques']]) : '',
+        teintes: c['Teintes et couleurs'] !== undefined ? texte_(d[c['Teintes et couleurs']]) : '',
         vedette: texte_(d[c['Vedette']]).toLowerCase() === 'oui',
         avant: photos.avant,
         photos: photos.apres,
