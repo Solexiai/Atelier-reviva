@@ -3,203 +3,137 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atelier Reviva — Site en construction</title>
-  <meta name="description" content="Atelier Reviva — Le site est en construction. Contactez-nous par téléphone pour toute demande." />
+  <title>Atelier Reviva | Transformation et revalorisation de meubles à Montréal</title>
+  <meta name="description" content="Atelier Reviva transforme et revalorise vos meubles à Montréal : sablage, travail des teintes, peinture à la main, vernis protecteur. Soumission gratuite avec photos." />
+  <link rel="canonical" href="https://atelierreviva.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f8f3eb;
-      --surface: #fffaf2;
-      --gold: #a78553;
-      --gold-soft: #cbb08a;
-      --text: #35363a;
-      --text-soft: #57585d;
-      --border: #e7d7be;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "DM Sans", Arial, sans-serif;
-      color: var(--text);
-      background: radial-gradient(circle at 50% 0, #fffdf9 0, var(--bg) 42%, #f4ece1 100%);
-      min-height: 100vh;
-      line-height: 1.45;
-    }
-
-    .construction-page {
-      width: min(1160px, calc(100% - 2.4rem));
-      margin: 0 auto;
-      padding: 2.4rem 0 2rem;
-    }
-
-    .brand { text-align: center; margin-bottom: 1.2rem; }
-
-    .brand-logo {
-      width: min(310px, 72vw);
-      height: auto;
-      object-fit: contain;
-    }
-
-    .panel {
-      background: color-mix(in oklab, var(--surface) 92%, white 8%);
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      padding: clamp(1.2rem, 3vw, 2rem);
-      box-shadow: 0 10px 35px rgba(102, 79, 43, 0.08);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: clamp(1.2rem, 2.8vw, 2.2rem);
-      align-items: center;
-    }
-
-    h1 {
-      font-family: "Cormorant Garamond", Georgia, serif;
-      color: var(--gold);
-      font-weight: 600;
-      font-size: clamp(2.15rem, 3.8vw, 4rem);
-      line-height: 1.05;
-      margin: 0 0 1rem;
-    }
-
-    .lead {
-      margin: 0;
-      font-size: clamp(1.08rem, 1.8vw, 1.9rem);
-      color: var(--text-soft);
-    }
-
-    .phone-block {
-      margin: 1.25rem 0 1.7rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      color: var(--gold);
-      text-decoration: none;
-      font-size: clamp(1.2rem, 2.2vw, 2rem);
-      font-weight: 700;
-    }
-
-    .phone-icon { font-size: 1.1em; }
-
-    h2 {
-      margin: 0 0 0.7rem;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      color: var(--gold);
-      font-size: clamp(1.8rem, 2.7vw, 2.6rem);
-      line-height: 1.1;
-    }
-
-    .hours {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      gap: 0.45rem;
-      max-width: 390px;
-    }
-
-    .hours li {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      border-bottom: 1px solid #efe4d2;
-      padding-bottom: 0.32rem;
-      font-size: clamp(1rem, 1.4vw, 1.2rem);
-    }
-
-    .hours span:last-child { font-weight: 500; }
-
-    .portrait {
-      margin: 0;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      border-radius: 22px;
-      border: 2px solid var(--gold-soft);
-      overflow: hidden;
-      background: #ede0cd;
-      box-shadow: 0 14px 26px rgba(91, 70, 38, 0.15);
-    }
-
-    .portrait img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-    }
-
-    .footline {
-      margin-top: 1.4rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: #8b785a;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(1.1rem, 2.1vw, 1.9rem);
-    }
-
-    @media (max-width: 900px) {
-      .grid { grid-template-columns: 1fr; }
-      .portrait { max-width: 520px; margin-inline: auto; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=20261130" />
+  <link rel="stylesheet" href="css/pages.css?v=20261130d" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+
+
+  <link rel="stylesheet" href="css/accueil.css?v=20261130" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Atelier Reviva", "url": "https://atelierreviva.com/", "description": "Atelier de revalorisation et de transformation de meubles à Montréal : sablage, travail des teintes, peinture à la main, vernis protecteur.", "telephone": "+1-514-430-6221", "email": "atelier.reviva.meubles@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "1853, rue Théodore", "addressLocality": "Montréal", "addressRegion": "QC", "postalCode": "H1V 3B7", "addressCountry": "CA"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "16:30"}], "areaServed": [{"@type": "City", "name": "Montréal"}, {"@type": "City", "name": "Laval"}, {"@type": "City", "name": "Longueuil"}, {"@type": "City", "name": "Brossard"}, {"@type": "AdministrativeArea", "name": "Rive-Sud de Montréal"}, {"@type": "AdministrativeArea", "name": "Rive-Nord de Montréal"}, {"@type": "AdministrativeArea", "name": "Québec"}]}</script>
 </head>
-<body>
-  <!-- TEMPORAIRE: page d'accueil "site en construction" pour la route / -->
-  <main class="construction-page">
-    <div class="brand">
+<body class="v4">
 
-<img
-  src="assets/images/logo-atelier-reviva.png"
-  class="brand-logo"
-  alt="Logo Atelier Reviva"
-  loading="eager"
-  fetchpriority="high"
-/>
-    </div>
-
-    <section class="panel" aria-labelledby="construction-title">
-      <div class="grid">
-        <article>
-          <h1 id="construction-title">Le site est en construction</h1>
-          <p class="lead">Merci pour votre patience.<br />En attendant, vous pouvez me rejoindre au&nbsp;:</p>
-
-          <a href="tel:+15144306221" class="phone-block" aria-label="Appeler Atelier Reviva au 514 430 6221">
-            <span class="phone-icon" aria-hidden="true">📞</span>
-            <span>(514) 430-6221</span>
-          </a>
-
-          <h2>Horaires</h2>
-          <ul class="hours" aria-label="Horaires d'ouverture">
-            <li><span>jeudi</span><span>9h00–16h30</span></li>
-            <li><span>vendredi</span><span>9h00–16h30</span></li>
-            <li><span>samedi</span><span>Fermé</span></li>
-            <li><span>dimanche</span><span>Fermé</span></li>
-            <li><span>lundi</span><span>9h00–16h30</span></li>
-            <li><span>mardi</span><span>9h00–16h30</span></li>
-            <li><span>mercredi</span><span>9h00–16h30</span></li>
-          </ul>
-        </article>
-
-         <figure class="portrait">
-          <img
-              src="./assets/images/atelier-reviva-photo.jpg"
-              alt="Atelier Reviva"
-              loading="eager"
-          />
-         </figure>
+<header class="site-header" id="header">
+    <div class="header-inner">
+      <div class="header-social">
+        <a href="#" aria-label="Facebook" class="social-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="Instagram" class="social-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" aria-label="Pinterest" class="social-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8.5 12a3.5 3.5 0 1 0 7 0 3.5 3.5 0 0 0-7 0z"/></svg></a>
       </div>
+      <a href="index.html" class="header-logo" aria-label="Atelier Reviva — Accueil">
+        <img class="logo-img" src="assets/images/logo-entete.png" alt="Atelier Reviva" width="451" height="341" />
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <ul class="nav-list"><li><a href="#accueil" class="nav-link active">Accueil</a></li><li><a href="#services" class="nav-link">Services</a></li><li><a href="portfolio.html" class="nav-link nav-page">Portfolio</a></li><li><a href="#meubles" class="nav-link">Meubles à vendre</a></li><li><a href="#blog" class="nav-link">Blog</a></li><li><a href="#contact" class="nav-link">Contact</a></li></ul>
+    </nav>
+  </header>
+<main>
+  <!-- 1. ACCUEIL = À PROPOS -->
+  <section class="v4-hero" id="accueil">
+    <img class="mob" src="assets/images/accueil/hero-commode-sauge.jpg" alt="">
+    <div class="panel">
+      <span class="hi">Bienvenue chez</span>
+      <h1 class="big">Atelier Reviva</h1>
+      <p class="sub">Transformation et revalorisation de meubles<br>à Montréal</p>
+      <a href="services.html#soumission" class="btn-gold">Demander une soumission</a>
+    </div>
+  </section>
+  <section class="op-sec op-story">
+    <div class="container">
+      <img src="assets/images/juliette-delannoy.jpg" alt="Juliette, fondatrice d'Atelier Reviva">
+      <div>
+        <span class="section-label">Un peu de mon histoire…</span>
+        <h2>Je m'appelle Juliette</h2>
+        <p>Pâtissière de formation, j'ai toujours aimé travailler de mes mains, créer et transformer les choses.</p>
+        <p>Ce que j'aime dans mon métier, c'est découvrir le potentiel d'un meuble, imaginer ce qu'il pourrait devenir et lui donner une seconde vie.</p>
+        <p>À travers Atelier Reviva, je souhaite montrer qu'il n'est pas toujours nécessaire d'acheter du neuf pour changer son intérieur.</p>
+        <p class="sig">— Juliette</p>
+      </div>
+    </div>
+  </section>
 
-      <p class="footline">Atelier Reviva – Nouveau Chapitre ♡ Merci d'être là ♡    – Juliette </p>
-    </section>
-  </main>
-</body>
-</html>
+  <!-- 2. SERVICES -->
+  <section class="op-sec op-srv" id="services">
+    <div class="container">
+      <div class="op-head"><span class="n">Services</span><h2>L'art de la revalorisation</h2></div>
+      <div class="op-sgrid">
+        <div class="op-s"><img src="assets/images/service-revalorisation-meubles.webp" alt=""><div><i>01</i><h3>Revalorisation et transformation</h3><p>Moderniser votre mobilier en préservant son caractère.</p></div></div>
+        <div class="op-s"><img src="assets/images/service-restauration-esthetique.webp" alt=""><div><i>02</i><h3>Bois naturel et teintes</h3><p>Sablage, teintures, paint wash, vernis protecteur.</p></div></div>
+        <div class="op-s"><img src="assets/images/service-peinture-finition.webp" alt=""><div><i>03</i><h3>Peinture et finitions</h3><p>Appliquée à la main, en harmonie avec votre intérieur.</p></div></div>
+        <div class="op-s"><img src="assets/images/service-conseils-personnalises.webp" alt=""><div><i>04</i><h3>Conseils personnalisés</h3><p>Couleurs, teintes, finitions et poignées : on choisit ensemble.</p></div></div>
+      </div>
+      <div class="op-terms"><span>Soumission gratuite</span><span>Acompte de 30 %</span><span>Taxes en sus</span><span>Transport non inclus</span></div>
+      <div class="op-center"><a href="services.html#soumission" class="btn-gold">Demander une soumission</a> &nbsp; <a href="services.html" class="btn btn-outline">Le détail des services</a></div>
+    </div>
+  </section>
+
+  <!-- 3. PORTFOLIO -->
+  <section class="op-sec op-port" id="portfolio">
+    <div class="container"><div class="op-head"><span class="n">Portfolio</span><h2>L'art de la transformation</h2></div></div>
+    <div class="v4-track" id="accueilPortfolio" aria-live="polite"></div>
+    <div class="op-center" style="margin-top:var(--space-md)"><a href="portfolio.html" class="btn-gold">Voir toutes les réalisations</a></div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="v4-avis">
+    <div class="container"><h2>Avis de clients</h2><div class="v4-gb"><span class="st">★★★★★</span><span class="c">5,0 · 20 avis Google</span></div></div>
+    <div class="v4-marquee"><div class="v4-row"><article class="v4-rev"><div class="av">M</div><div class="s">★★★★★</div><p>« Juliette et Alcide ont su relever le défi avec brio et en un temps record ! »</p><footer><strong>Marjolaine C.</strong><span>4 chaises de cuisine</span></footer></article><article class="v4-rev"><div class="av">J</div><div class="s">★★★★★</div><p>« Le travail est impeccable, les finitions sont incroyables. Pour moi, c'est un 11/10 ! »</p><footer><strong>Jessica V.</strong><span>Coiffeuse</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Elle m'a bien conseillée, a travaillé de façon impeccable et rapidement. Mes tables sont superbes ! »</p><footer><strong>Anne-Marie P.</strong><span>Tables de chevet en noyer</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Très disponible, réactive, et elle m'a proposé des idées pertinentes tout au long du projet. »</p><footer><strong>Alissa B.</strong><span>Salle à manger ancienne</span></footer></article><article class="v4-rev"><div class="av">L</div><div class="s">★★★★★</div><p>« Juliette m'a proposé différentes idées. Le résultat final est parfait ! »</p><footer><strong>Lori V.</strong><span>Meuble radio des grands-parents</span></footer></article><article class="v4-rev"><div class="av">E</div><div class="s">★★★★★</div><p>« Le résultat était tout simplement magnifique ! Elle a un immense talent. »</p><footer><strong>Elianne M.</strong><span>Commodes antiques</span></footer></article><article class="v4-rev"><div class="av">C</div><div class="s">★★★★★</div><p>« Elle a emballé mon meuble pour qu'il reste beau dans le transport. Un petit bijou ! »</p><footer><strong>Christiane P.</strong><span>Commode de la boutique</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Elle a fait les recherches selon nos critères, puis l'a revalorisée avec beaucoup de goût. »</p><footer><strong>Amandine R.</strong><span>Commode dénichée pour nous</span></footer></article><article class="v4-rev"><div class="av">R</div><div class="s">★★★★★</div><p>« Professionnelle, à l'écoute et avec une excellente communication. Je recommande grandement. »</p><footer><strong>Rachel P.</strong><span>Meuble de famille</span></footer></article><article class="v4-rev"><div class="av">M</div><div class="s">★★★★★</div><p>« Superbe travail de restauration, jusqu'à la fabrication d'une nouvelle base en merisier. »</p><footer><strong>Martine B.</strong><span>Nouvelle base en merisier</span></footer></article><article class="v4-rev"><div class="av">G</div><div class="s">★★★★★</div><p>« Nous avons fait faire un meuble sur mesure avec Juliette et nous sommes extrêmement contents ! »</p><footer><strong>Gabriella H.</strong><span>Meuble sur mesure</span></footer></article><article class="v4-rev"><div class="av">D</div><div class="s">★★★★★</div><p>« On sent le soin, le talent et la passion dans chaque détail. »</p><footer><strong>Daniel T.</strong><span>Meubles de la maison</span></footer></article><article class="v4-rev"><div class="av">M</div><div class="s">★★★★★</div><p>« Juliette et Alcide ont su relever le défi avec brio et en un temps record ! »</p><footer><strong>Marjolaine C.</strong><span>4 chaises de cuisine</span></footer></article><article class="v4-rev"><div class="av">J</div><div class="s">★★★★★</div><p>« Le travail est impeccable, les finitions sont incroyables. Pour moi, c'est un 11/10 ! »</p><footer><strong>Jessica V.</strong><span>Coiffeuse</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Elle m'a bien conseillée, a travaillé de façon impeccable et rapidement. Mes tables sont superbes ! »</p><footer><strong>Anne-Marie P.</strong><span>Tables de chevet en noyer</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Très disponible, réactive, et elle m'a proposé des idées pertinentes tout au long du projet. »</p><footer><strong>Alissa B.</strong><span>Salle à manger ancienne</span></footer></article><article class="v4-rev"><div class="av">L</div><div class="s">★★★★★</div><p>« Juliette m'a proposé différentes idées. Le résultat final est parfait ! »</p><footer><strong>Lori V.</strong><span>Meuble radio des grands-parents</span></footer></article><article class="v4-rev"><div class="av">E</div><div class="s">★★★★★</div><p>« Le résultat était tout simplement magnifique ! Elle a un immense talent. »</p><footer><strong>Elianne M.</strong><span>Commodes antiques</span></footer></article><article class="v4-rev"><div class="av">C</div><div class="s">★★★★★</div><p>« Elle a emballé mon meuble pour qu'il reste beau dans le transport. Un petit bijou ! »</p><footer><strong>Christiane P.</strong><span>Commode de la boutique</span></footer></article><article class="v4-rev"><div class="av">A</div><div class="s">★★★★★</div><p>« Elle a fait les recherches selon nos critères, puis l'a revalorisée avec beaucoup de goût. »</p><footer><strong>Amandine R.</strong><span>Commode dénichée pour nous</span></footer></article><article class="v4-rev"><div class="av">R</div><div class="s">★★★★★</div><p>« Professionnelle, à l'écoute et avec une excellente communication. Je recommande grandement. »</p><footer><strong>Rachel P.</strong><span>Meuble de famille</span></footer></article><article class="v4-rev"><div class="av">M</div><div class="s">★★★★★</div><p>« Superbe travail de restauration, jusqu'à la fabrication d'une nouvelle base en merisier. »</p><footer><strong>Martine B.</strong><span>Nouvelle base en merisier</span></footer></article><article class="v4-rev"><div class="av">G</div><div class="s">★★★★★</div><p>« Nous avons fait faire un meuble sur mesure avec Juliette et nous sommes extrêmement contents ! »</p><footer><strong>Gabriella H.</strong><span>Meuble sur mesure</span></footer></article><article class="v4-rev"><div class="av">D</div><div class="s">★★★★★</div><p>« On sent le soin, le talent et la passion dans chaque détail. »</p><footer><strong>Daniel T.</strong><span>Meubles de la maison</span></footer></article></div></div>
+  </section>
+
+  <!-- 4. MEUBLES À VENDRE -->
+  <section class="op-sec op-shop" id="meubles">
+    <div class="container">
+      <div class="op-head"><span class="n">Meubles à vendre</span><h2>Mes coups de cœur</h2><p>Je chine et transforme quelques pièces, quand mon carnet de commandes me le permet.</p></div>
+      <p class="op-vide" id="accueilMeublesVide" hidden>Aucune pièce en ce moment. Inscrivez-vous sur la page Meubles à vendre pour être averti dès qu'une pièce arrive.</p>
+      <div class="op-bgrid" id="accueilMeubles"></div>
+      <p class="op-note">Prix taxes en sus · Livraison possible moyennant des frais</p>
+      <div class="op-center" style="margin-top:1.4rem"><a href="meubles.html" class="btn-gold">Voir la page Meubles à vendre</a></div>
+    </div>
+  </section>
+
+  <!-- 5. BLOG -->
+  <section class="op-sec op-blog" id="blog">
+    <div class="container">
+      <div class="op-head"><span class="n">Blog</span><h2>Conseils et inspirations</h2></div>
+      <div class="op-agrid"><a class="op-a" href="blog.html"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><span>Conseils</span><h3>Pourquoi acheter un meuble revalorisé</h3><span class="lire">Lire →</span></a><a class="op-a" href="blog.html"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><span>Avant / Après</span><h3>Idées pour transformer un buffet ancien</h3><span class="lire">Lire →</span></a><a class="op-a" href="blog.html"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"><span>Décoration</span><h3>Intégrer un meuble restauré dans un intérieur moderne</h3><span class="lire">Lire →</span></a></div>
+      <div class="op-center" style="margin-top:var(--space-md)"><a href="blog.html" class="btn-gold">Voir tous les articles</a></div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT -->
+  <section class="op-sec op-contact" id="contact">
+    <div class="container">
+      <div class="op-head"><span class="n">Contact</span><h2>Parlons de votre meuble</h2></div>
+      <div class="op-cgrid">
+        <div class="op-info">
+          <h3>Atelier Reviva</h3>
+          <p>1853, rue Théodore, Montréal (QC) H1V 3B7<br><a href="tel:+15144306221">(514) 430-6221</a><br><a href="mailto:atelier.reviva.meubles@gmail.com">atelier.reviva.meubles@gmail.com</a></p>
+          <p style="margin-top:1rem">Du lundi au vendredi, 9 h à 16 h 30<br>Visites sur rendez-vous · Réponse dans les meilleurs délais</p>
+          <div class="btns"><a href="services.html#soumission" class="btn-gold">Demander une soumission</a><a href="contact.html" class="btn btn-outline">Toutes les coordonnées</a></div>
+        </div>
+        <iframe class="op-map" title="Carte : Atelier Reviva, 1853 rue Théodore, Montréal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Atelier+Reviva,+1853+Rue+Th%C3%A9odore,+Montr%C3%A9al,+QC+H1V+3B7&amp;t=k&amp;z=17&amp;hl=fr&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand"><a href="index.html" class="footer-logo-link" aria-label="Atelier Reviva"><div class="footer-logo-mark"><img src="assets/images/logo-meuble.png" alt="" width="52" height="52" /></div><div><p class="footer-brand-name">Atelier Reviva</p><p class="footer-brand-tag">Revalorisation de meubles</p></div></a><p class="footer-tagline">Transformer et revaloriser les meubles avec soin et savoir-faire artisanal — à Montréal.</p></div>
+      <div class="footer-links-col"><h4 class="footer-heading">Navigation</h4><ul class="footer-links"><li><a href="#accueil">Accueil</a></li><li><a href="#services">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="#meubles">Meubles à vendre</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="footer-links-col"><h4 class="footer-heading">Services</h4><ul class="footer-links"><li><a href="services.html">Revalorisation et transformation</a></li><li><a href="services.html">Bois naturel et teintes</a></li><li><a href="services.html">Peinture et finitions</a></li><li><a href="services.html">Conseils personnalisés</a></li></ul></div>
+      <div class="footer-links-col"><h4 class="footer-heading">Contact</h4><ul class="footer-links footer-contact"><li>Montréal, Québec</li><li><a href="mailto:atelier.reviva.meubles@gmail.com">atelier.reviva.meubles@gmail.com</a></li><li><a href="tel:+15144306221">(514) 430-6221</a></li></ul><div class="footer-shopify"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Meubles réservés en ligne, payés par Interac ou à la cueillette</span></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Atelier Reviva. Tous droits réservés.</p><div class="footer-legal"><a href="confidentialite.html">Politique de confidentialité</a><a href="faq.html">FAQ</a></div></div>
+  </footer>
+<script src="js/main.js"></script>
+<script src="js/accueil.js?v=20261130"></script>
+</body></html>

@@ -1596,3 +1596,27 @@ em {
 .footer-logo-mark img{display:block;width:100%;height:100%;object-fit:contain}
 @media (max-width:768px){ .logo-img{height:62px} }
 @media (min-width:769px){ .site-header.scrolled .logo-img{height:58px} }
+
+/* ───── EN-TÊTE PLUS VISIBLE + MENU MOBILE (toutes les pages) ───── */
+
+.logo-img{height:132px!important}
+.site-header.scrolled .logo-img{height:70px!important}
+.nav-link{font-size:.98rem!important;letter-spacing:.2em!important;color:var(--text-main)!important;font-weight:500!important;padding:1.25rem 0!important}
+.nav-link.active,.nav-link:hover{color:var(--terracotta)!important}
+.nav-link::after{height:2px!important}
+.site-header nav ul,.nav-list{gap:3rem!important}
+.site-header svg{width:22px!important;height:22px!important}
+@media(max-width:768px){.logo-img{height:84px!important}}
+
+
+@media(max-width:768px){
+ .menu-toggle{display:flex!important;flex-direction:row!important;align-items:center;gap:.5rem;padding:.55rem .8rem!important;border:1px solid var(--sand)!important;border-radius:100px;background:var(--white)!important;width:auto!important;height:auto!important}
+ .menu-toggle::after{content:"Menu";font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-main);font-weight:500}
+ .menu-toggle.open::after{content:"Fermer"}
+ .menu-toggle span{display:none!important}
+ .menu-toggle::before{content:"☰";font-size:1.05rem;color:var(--terracotta);line-height:1}
+ .menu-toggle.open::before{content:"✕"}
+ .nav-link{font-size:1rem!important;padding:1.05rem 0!important;text-align:center}
+ .nav-list,.site-header nav ul{gap:0!important}
+ .main-nav.open{max-height:80vh!important;box-shadow:0 12px 24px rgba(60,40,25,.12)}
+}
