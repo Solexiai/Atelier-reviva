@@ -8,7 +8,6 @@
 
   /* Adresse du programme Google de l'atelier (la même que le formulaire de soumission) */
   const API = 'https://script.google.com/macros/s/AKfycbxUNcPUhB7HPZa6l9rCJaNuNPS1ngCbYOpYr_2m65ub1KtEpGh5nN0tAGjOFbc-wMHR6g/exec';
-  const DELAI_RESERVATION = '48 h';
   const CLE_STOCKAGE = 'atelier-reviva-inventaire';
 
   const $ = id => document.getElementById(id);
@@ -21,7 +20,6 @@
   const dialog = $('meubleDialog');
   if (!grille) return;
 
-  document.querySelectorAll('.delai-texte, #promiseDelay').forEach(el => { el.textContent = DELAI_RESERVATION; });
 
   let meubles = [];
   let filtreActif = 'tout';
@@ -230,7 +228,7 @@
         form.hidden = false;
         $('resPrenom').focus();
       });
-      actions.append(b, el('p', { class: 'meuble-cta-note', text: 'Réservé ' + DELAI_RESERVATION + ' pour vous · aucun paiement en ligne' }));
+      actions.append(b, el('p', { class: 'meuble-cta-note', text: 'Réservé pour vous · aucun paiement en ligne' }));
     } else {
       actions.append(el('p', { class: 'meuble-indispo', text: m.statut === 'Réservé'
         ? 'Ce meuble est réservé par un autre client. Il arrive qu\'une réservation ne se concrétise pas : inscrivez-vous pour être averti.'
@@ -329,7 +327,6 @@
       document.querySelectorAll('#reservationOk .ok-num').forEach(n => { n.textContent = r.numero; });
       $('okPrix').textContent = prixTexte(r.prix);
       $('okInterac').textContent = r.interac;
-      $('okDate').textContent = r.payerAvant;
       $('reservationOk').hidden = false;
       $('reservationOk').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       m.statut = 'Réservé';

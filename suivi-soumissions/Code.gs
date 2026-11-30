@@ -1232,7 +1232,7 @@ function alerterReservation_(numero, meuble, c, payerAvant, lienLigne) {
           ligne('Prix', meuble.prix ? meuble.prix + ' $' : '') +
           ligne('Client', texte_(c.prenom) + ' ' + texte_(c.nom)) + ligne('Courriel', c.email) + ligne('Téléphone', c.telephone) +
           ligne('Remise', texte_(c.remise) === 'livraison' ? 'Livraison à organiser' : 'Cueillette') +
-          ligne('Message', c.message) + ligne('Paiement attendu avant le', dateEnFrancais_(payerAvant)) +
+          ligne('Message', c.message) + ligne('À relancer si sans nouvelles le', dateEnFrancais_(payerAvant)) +
         '</table>' +
         '<p style="margin-top:16px;">Le meuble est passé à « Réservé » sur le site. Quand le virement Interac arrive, mettez la réservation à <strong>Paiement reçu</strong> ; ' +
           'quand le client repart avec, à <strong>Remis au client</strong> (le meuble passe Vendu). Si rien n\'arrive, <strong>Annulée</strong> le remet en vente.</p>' +
@@ -1247,14 +1247,13 @@ function confirmerReservation_(numero, meuble, c, payerAvant) {
   const lieu = CONFIG.LIEU_CUEILLETTE ? ' ' + CONFIG.LIEU_CUEILLETTE : '';
   const texte =
     'Bonjour ' + texte_(c.prenom) + ',\n\n' +
-    'Bonne nouvelle : « ' + meuble.nom + ' » vous est réservé jusqu\'au ' + dateEnFrancais_(payerAvant) + ' (référence ' + numero + ').\n\n' +
+    'Bonne nouvelle : « ' + meuble.nom + ' » vous est réservé (référence ' + numero + ').\n\n' +
     'Pour confirmer votre achat, deux options :\n' +
     '• Virement Interac de ' + prix + ' à ' + courrielInterac_() + ', en indiquant ' + numero + ' dans le message ;\n' +
     '• ou paiement à la cueillette' + lieu + ' : répondez à ce courriel pour fixer un rendez-vous.\n\n' +
     (livraison
       ? 'Vous avez demandé une livraison : je vous écris très vite pour convenir de la date et des frais.\n\n'
       : 'Je vous écris très vite pour convenir du moment de la cueillette.\n\n') +
-    'Sans nouvelles de votre part d\'ici le ' + dateEnFrancais_(payerAvant) + ', la pièce sera remise en vente.\n\n' +
     'Merci de faire vivre une deuxième vie à ce meuble !\n' + CONFIG.SIGNATURE + '\n' + CONFIG.TELEPHONE;
 
   MailApp.sendEmail({
