@@ -53,6 +53,7 @@
       const cadre = bloc.parentElement;
       if (!cadre) return;
       cadre.style.aspectRatio = String(ratio);
+      cadre.style.setProperty('--cale', (100 / ratio).toFixed(2) + '%');
       const vedette = cadre.closest('.real-vedette');
       if (vedette) vedette.classList.toggle('is-portrait', ratio < 1);
     };

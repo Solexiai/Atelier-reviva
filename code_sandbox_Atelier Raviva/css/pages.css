@@ -1521,11 +1521,20 @@ button[type="submit"]:disabled {
 .real-dialog-media { max-height: calc(100vh - 9rem); margin: 0 auto; }
 @media (max-width: 1024px) { .real-vedette.is-portrait { grid-template-columns: 1fr; } }
 
-/* Safari / iPhone : la hauteur 100 % ne se calcule pas dans un cadre dimensionné par aspect-ratio
-   (la photo tombait à 0 px de haut). Le curseur remplit donc son cadre en position absolue. */
+/* iPhone / Safari : ne pas dépendre de aspect-ratio (absent des iOS plus anciens, la photo tombait à 0 px).
+   Une cale invisible en padding donne la hauteur au cadre, le curseur le remplit en position absolue. */
 .real-vedette-media, .real-card-media, .real-dialog-media { position: relative; }
+.real-vedette-media::before, .real-card-media::before, .real-dialog-media::before {
+  content: ''; display: block; padding-top: var(--cale, 75%);
+}
 .real-vedette-media > .ba-slider, .real-card-media > .ba-slider, .real-dialog-media > .ba-slider {
-  position: absolute; inset: 0; width: auto; height: auto;
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; width: auto; height: auto;
+}
+.real-vedette-media .ba-slider img, .real-card-media .ba-slider img, .real-dialog-media .ba-slider img {
+  top: 0; right: 0; bottom: 0; left: 0;
+}
+.real-vedette-media .ba-img-apres, .real-card-media .ba-img-apres, .real-dialog-media .ba-img-apres {
+  -webkit-clip-path: inset(0 0 0 var(--pos)); clip-path: inset(0 0 0 var(--pos));
 }
 
 /* ═══════════════════════════════════════════════════════════
