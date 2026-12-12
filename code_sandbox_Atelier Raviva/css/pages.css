@@ -1523,7 +1523,8 @@ button[type="submit"]:disabled {
 
 /* iPhone / Safari : ne pas dépendre de aspect-ratio (absent des iOS plus anciens, la photo tombait à 0 px).
    Une cale invisible en padding donne la hauteur au cadre, le curseur le remplit en position absolue. */
-.real-vedette-media, .real-card-media, .real-dialog-media { position: relative; }
+/* Safari : un élément de grille avec aspect-ratio ne s'étire pas (largeur 0) → largeur imposée. */
+.real-vedette-media, .real-card-media, .real-dialog-media { position: relative; width: 100%; justify-self: stretch; }
 .real-vedette-media::before, .real-card-media::before, .real-dialog-media::before {
   content: ''; display: block; padding-top: var(--cale, 75%);
 }
