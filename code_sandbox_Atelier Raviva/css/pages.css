@@ -1521,6 +1521,13 @@ button[type="submit"]:disabled {
 .real-dialog-media { max-height: calc(100vh - 9rem); margin: 0 auto; }
 @media (max-width: 1024px) { .real-vedette.is-portrait { grid-template-columns: 1fr; } }
 
+/* Safari / iPhone : la hauteur 100 % ne se calcule pas dans un cadre dimensionné par aspect-ratio
+   (la photo tombait à 0 px de haut). Le curseur remplit donc son cadre en position absolue. */
+.real-vedette-media, .real-card-media, .real-dialog-media { position: relative; }
+.real-vedette-media > .ba-slider, .real-card-media > .ba-slider, .real-dialog-media > .ba-slider {
+  position: absolute; inset: 0; width: auto; height: auto;
+}
+
 /* ═══════════════════════════════════════════════════════════
    PAGE SERVICES (refonte)
    ═══════════════════════════════════════════════════════════ */
